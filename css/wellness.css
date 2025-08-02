@@ -1,0 +1,38 @@
+﻿.header-banner {
+    background: url('/assets/bg-wellness.jpg') center/cover no-repeat;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.step-box {
+    flex: 1;
+    padding: 1rem;
+    text-align: center;
+    background: #f9f9f9;
+    border-radius: 10px;
+    font-weight: 600;
+    border: 2px solid transparent;
+}
+
+    .step-box.active {
+        border-color: #c91f3e;
+        background-color: #fff0f3;
+        color: #c91f3e;
+    }
+
+.class-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+    .class-card:hover {
+        transform: translateY(-5px);
+        transition: all 0.3s ease;
+    }

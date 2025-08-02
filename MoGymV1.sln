@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoGymV1", "MoGymV1.csproj", "{F5FF93BB-EADC-45B0-BEE2-F92C15E22228}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5FF93BB-EADC-45B0-BEE2-F92C15E22228}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5FF93BB-EADC-45B0-BEE2-F92C15E22228}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5FF93BB-EADC-45B0-BEE2-F92C15E22228}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5FF93BB-EADC-45B0-BEE2-F92C15E22228}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30C62EC7-FAE0-4EEA-A45D-1F032E6A0F6A}
+	EndGlobalSection
+EndGlobal

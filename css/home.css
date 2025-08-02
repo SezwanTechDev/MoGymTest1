@@ -1,0 +1,44 @@
+﻿.hero-section {
+    background: linear-gradient(to right, #000000, #0f2f1e);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+    .hero-section h1 {
+        font-size: 3rem;
+        font-weight: bold;
+    }
+
+    .hero-section p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: auto;
+    }
+
+.section-title {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.info-section {
+    padding: 60px 0;
+}
+
+    .info-section h3 {
+        color: #0b5d39;
+    }
+
+.card-deck .card {
+    border: none;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.pricing-card {
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+    .pricing-card .card-body {
+        padding: 2rem;
+    }
